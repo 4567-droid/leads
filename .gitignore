@@ -1,0 +1,5 @@
+# Los leads en texto plano NUNCA se suben (el repo es público).
+*.csv
+leads.json
+node_modules/
+.DS_Store
